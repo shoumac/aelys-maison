@@ -1,69 +1,24 @@
-AELYS MAISON — SITE WEB
-=======================
+AELYS MAISON — MISE À JOUR AVEC TARIFS ET EXPÉRIENCES
+====================================================
 
-CONTENU DU DOSSIER
-- index.html : site web complet, adapté aux mobiles.
-- logo-aelys.webp : logo fourni pour AELYS Maison.
-- extensions-cils-mini.webp : miniature uniquement, cadrée sur les yeux et les cils.
-- red-light-mini.webp : miniature uniquement pour la prestation Red Light.
-- references-tarifs/ : copies des trois visuels de tarifs transmis, conservées comme références.
+NOUVEAUTÉS
+- Rubrique « L’Énergie » : soin énergétique AELYS à 70 €.
+- Option intuitive complémentaire : +10 €.
+- Rubrique « L’Intuition » : tirage intuitif complet à 60 €.
+- Mention explicite : les tirages AELYS ne portent pas sur les questions financières.
+- Nouvelle rubrique « Les expériences AELYS » :
+  * Lumière + Énergie : 75 € (5 min de lumière visage & cou, puis soin énergétique).
+  * Énergie + Intuition : 80 € (soin énergétique avec bref tirage intuitif complémentaire).
+- Les trois visuels transmis ont été ajoutés dans le dossier visuels/.
+- Les miniatures épurées des soins énergétiques et des tirages restent en place.
+- Navigation responsive conservée pour téléphone et ordinateur.
+- Réservation WhatsApp conservée ; demande à confirmer manuellement par Eden.
 
-IDENTITÉ VISUELLE
-Le site reprend l'univers des visuels Instagram transmis : fond crème/beige, écriture élégante à empattements, texte brun très foncé, lignes fines et ornements discrets. Le logo d'origine est conservé.
-Les photos générées sont utilisées uniquement comme miniatures des rubriques. Aucune grande photo de visage n'est affichée dans les pages de détail. La miniature des extensions est cadrée pour mettre les yeux et les cils en priorité.
+PUBLICATION
+1. Décompresser ce ZIP.
+2. Remplacer les fichiers du dépôt GitHub Pages par tout le contenu décompressé.
+3. Vérifier que le dossier « visuels » est bien envoyé avec ses trois images.
+4. Publier/Commit les modifications sur la branche GitHub Pages.
+5. Ouvrir le site et faire Ctrl+F5 sur ordinateur ou actualiser sur téléphone.
 
-EXTENSIONS DE CILS — POSE COMPLÈTE
-- Cil à cil : 65 € — Naturel, fin et élégant.
-- Mixte : 75 € — Un équilibre entre naturel et intensité.
-- Volume russe : 85 € — Un regard plus dense et sophistiqué.
-- Wispy Signature : 100 € — Effet texturé, aérien et travaillé.
-
-REMPLISSAGE — 2 SEMAINES
-- Cil à cil : 45 €
-- Mixte : 50 €
-- Volume russe : 55 €
-- Wispy Signature : 65 €
-
-REMPLISSAGE — 3 SEMAINES
-- Cil à cil : 50 €
-- Mixte : 60 €
-- Volume russe : 65 €
-- Wispy Signature : 75 €
-
-Condition de remplissage : uniquement si au moins 40 % des cils d'origine sont encore présents. Au-delà, le tarif d'une pose complète est appliqué.
-
-RED LIGHT — PHOTOBIOMODULATION ROUGE & PROCHE INFRAROUGE
-Séances :
-- 15 min : 15 €
-- 30 min : 25 €
-- 45 min : 35 €
-- 60 min : 45 €
-
-Cures :
-- 4 × 30 min : 90 €
-- 6 × 30 min : 125 €
-- 4 × 60 min : 165 €
-- 6 × 60 min : 240 €
-
-Les informations de bienfaits sont présentées comme des bénéfices esthétiques et de bien-être possibles, sans promesse de guérison ni garantie de résultat. En cas de problème persistant, la page recommande de demander conseil à un professionnel de santé et de vérifier les précautions liées à l'appareil.
-
-AUTRES RUBRIQUES
-- Soins beauté & bien-être : rubrique présente, prestations et tarifs à compléter.
-- Tirages de cartes : rubrique présente, formules et tarifs à compléter.
-- Histoire AELYS : texte provisoire à personnaliser avec l'histoire de la fondatrice.
-
-PRISE DE RENDEZ-VOUS WHATSAPP
-Le formulaire demande la prestation, la date souhaitée, une plage horaire, le prénom, le téléphone et un message facultatif. Il ouvre WhatsApp avec le message prérempli.
-Numéro actuellement configuré : 06 61 75 84 73 (format wa.me : 33661758473).
-Pour le remplacer lorsque le numéro réunionnais sera actif, modifier la constante WHATSAPP_NUMBER dans index.html avec le numéro au format international sans + ni espaces (ex. 262XXXXXXXX).
-
-IMPORTANT : une demande WhatsApp n'est pas une réservation confirmée. Eden doit vérifier ses disponibilités et confirmer personnellement le rendez-vous par WhatsApp.
-
-PUBLICATION GRATUITE AVEC GITHUB PAGES
-1. Décompresser le ZIP.
-2. Créer un dépôt GitHub nommé aelys-maison.
-3. Ajouter index.html, logo-aelys.webp, extensions-cils-mini.webp et red-light-mini.webp à la racine du dépôt.
-4. Dans Settings > Pages, choisir Deploy from a branch, branche main, dossier / (root), puis enregistrer.
-5. GitHub fournira une adresse publique à placer dans la bio Instagram.
-
-Les visuels de référence des tarifs peuvent rester dans le dossier references-tarifs ; ils ne sont pas nécessaires au fonctionnement du site.
+Note : les textes décrivent des prestations de bien-être et de réflexion personnelle, sans promesse de résultat médical ou de prédiction certaine.
