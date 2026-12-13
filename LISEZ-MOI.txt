@@ -22,3 +22,12 @@ PUBLICATION
 5. Ouvrir le site et faire Ctrl+F5 sur ordinateur ou actualiser sur téléphone.
 
 Note : les textes décrivent des prestations de bien-être et de réflexion personnelle, sans promesse de résultat médical ou de prédiction certaine.
+
+MISE À JOUR VERSION 4 :
+- Miniature de la rubrique Expériences remplacée par le visuel doux et épuré validé.
+- Sur téléphone, la barre de navigation inférieure comporte maintenant cinq boutons, avec « Expériences » au centre.
+- Les deux formules Expériences sont ajoutées au choix de prestation du formulaire WhatsApp.
+
+MISE EN PAGE DES EXPERIENCES
+- La rubrique « Expériences AELYS » est centrée dans la grille des miniatures sur ordinateur et sur téléphone.
+- Elle reste également au centre de la barre de navigation mobile.
