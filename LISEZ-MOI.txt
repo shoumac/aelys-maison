@@ -1,0 +1,28 @@
+AELYS MAISON — SITE WEB
+
+Le site est conçu pour être publié comme un site web mobile, accessible par un seul lien depuis la bio Instagram.
+
+IDENTITÉ VISUELLE
+- Logo AELYS fourni, conservé tel quel.
+- Palette inspirée de la page Instagram : ivoire, crème, champagne, beige rosé et accents dorés doux.
+- Typographie éditoriale à empattements, dans l'esprit des visuels Instagram. Le logo conserve sa propre typographie originale.
+- Les photos générées sont des visuels temporaires d'illustration ; remplacez-les par les photos réelles des prestations dès qu'elles seront disponibles.
+
+FICHIERS
+- index.html : site complet
+- logo-aelys.webp : logo fourni
+- extensions-cils.webp : visuel d'illustration pour les extensions de cils
+- red-light.webp : visuel d'illustration pour la Red Light
+
+PRISE DE RENDEZ-VOUS
+Le formulaire prépare un message et ouvre WhatsApp au numéro actuellement configuré : 06 61 75 84 73.
+Le rendez-vous n'est pas confirmé automatiquement : Eden doit vérifier ses disponibilités et confirmer elle-même par WhatsApp.
+Quand le numéro réunionnais sera actif, remplacez la constante WHATSAPP_NUMBER dans index.html par le numéro au format international sans + ni espaces (ex. 262XXXXXXXX).
+
+PUBLICATION GRATUITE AVEC GITHUB PAGES
+1. Créez un dépôt public nommé aelys-maison sur GitHub.
+2. Décompressez ce ZIP et envoyez les fichiers contenus dans le dossier aelys-maison-app à la racine du dépôt.
+3. Dans Settings > Pages, choisissez Deploy from a branch, branche main et dossier /(root), puis enregistrez.
+4. GitHub affichera le lien public du site. Placez ce lien dans la bio Instagram.
+
+Les tarifs, durées, photos authentiques, avis et détails des soins restent à compléter après validation par AELYS Maison.
